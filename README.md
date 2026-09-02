@@ -3,7 +3,7 @@
 
 
 ### About me
-Yoyo enthusiast (Hence string)
+Yoyo enthusiast!
 
 I earned my MS in Physics in May 2024 and like to apply good software engineering to scientific projects. I have also taught high school physics/math and have TAed college physics, as well as developed and taught a computational physics workshop for undergraduate research.
 
@@ -31,7 +31,7 @@ I earned my MS in Physics in May 2024 and like to apply good software engineerin
 - J. Klay, S. Christiansen, J. Pruitt; [Construction of the ALICE FT0-C Support Structure in ROOT Geometry](https://raw.github.com/Json-To-String/Json-To-String/main/Construction%20of%20FT0-C%20Support%20Structure%20in%20ROOT%20Geometry.pdf), Cal Poly FROST 2021
 - M. Beekman, A. Jarymowycz, J. Pruitt, K. Thomson, A. Tinkess; [C71.00050 : An evaluation of methods for measuring thermomagnetic transport properties of bulk and thin film materials](https://meetings.aps.org/Meeting/MAR20/Session/C71.50), APS March 2020
   
-📫 Feel free to email me at ***pruitt.jason8164@gmail.com***
+Feel free to email me at ***pruitt.jason8164@gmail.com***
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
