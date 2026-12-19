@@ -21,6 +21,7 @@ I earned my MS in Physics in May 2024 and like to apply good software engineerin
 - Simulation of Galaxy Tidal Interactions [GalaxySim](https://github.com/Json-To-String/GalaxySim)
 
 ### Publications
+- B. Miller et al, [Approximate simulation of complex quantum circuits with sparse tensors]https://pubs.aip.org/aip/apq/article/3/4/046111/3409867/Approximate-simulation-of-complex-quantum-circuits?searchresult=1)
 - S. Acharya et al, [ALICE upgrades during the LHC Long Shutdown 2
 ](https://iopscience.iop.org/article/10.1088/1748-0221/19/05/P05062/meta), JINST 19 P05062, May 2024
 - J. Pruitt, [Development of the ALICE FIT FT0-A Detector Frame in ROOT Geometry](https://digitalcommons.calpoly.edu/physsp/202/), DigitalCommons, physsp 202 June 2021
